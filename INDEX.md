@@ -4,6 +4,7 @@
 
 | 日期 | 标题 | 来源 | 标签 | 摘要 |
 |------|------|------|------|------|
+| 2026-11-30 | [超简单 DSH 智能体团队：3 个开关，让 DeepSeek 带着 Codex 和 Claude Code 干活](2026-11-30-dsh-agent-team.md) | X/leaf_sanren | `AI` `Agent` `工具` | DeepSeek 拆活验收，按依赖用子 Agent、任务板或外部编码工具。 |
 | 2026-11-30 | [Critical thinking when agents do the work](2026-11-30-addy-osmani-agent-critical-thinking.md) | X/Addy Osmani | `AI` `Agent` `方法论` | 委托执行，不交出判断；先写假设和验收标准，再检查证据没覆盖什么。 |
 | 2026-11-28 | [后 AI 时代最重要的问题（冯骥）](2026-11-28-feng-ji-post-ai-human-value.md) | 微信公众号/冯骥Yocar | `AI` `投资` `职业` | 创作普及不等于分发和收益普及；作者提出把部分 AI 超额财富作为公共红利。 |
 | 2026-11-27 | [Hugging Face 多 Harness 强化学习](2026-11-27-multi-harness-rl.md) | 微信公众号/Hugging Face | `AI` `Agent` `harness engineering` | 同权重换框架分数大变；多框架 RL 分散增益，但总分差距在噪声内，采样预算不等。 |
