@@ -4,6 +4,7 @@
 
 | 日期 | 标题 | 来源 | 标签 | 摘要 |
 |------|------|------|------|------|
+| 2026-11-30 | [Critical thinking when agents do the work](2026-11-30-addy-osmani-agent-critical-thinking.md) | X/Addy Osmani | `AI` `Agent` `方法论` | 委托执行，不交出判断；先写假设和验收标准，再检查证据没覆盖什么。 |
 | 2026-11-28 | [后 AI 时代最重要的问题（冯骥）](2026-11-28-feng-ji-post-ai-human-value.md) | 微信公众号/冯骥Yocar | `AI` `投资` `职业` | 创作普及不等于分发和收益普及；作者提出把部分 AI 超额财富作为公共红利。 |
 | 2026-11-27 | [Hugging Face 多 Harness 强化学习](2026-11-27-multi-harness-rl.md) | 微信公众号/Hugging Face | `AI` `Agent` `harness engineering` | 同权重换框架分数大变；多框架 RL 分散增益，但总分差距在噪声内，采样预算不等。 |
 | 2026-11-26 | [古典产品经理的衰亡：三条出路，三条都走不通（纯银/犬校）](2026-11-26-classical-pm-decline-quanyin.md) | 微信公众号/产品犬舍 | `AI产品` `职业` `方法论` | PM 价值由「尚未满足的需求规模」赋予；AI 新需求一头一尾（基座鲸吞+按需生成），中间层被挤没；三条出路+拥抱 AI 的三个陷阱；「收敛」能力被废掉（存疑）。 |
