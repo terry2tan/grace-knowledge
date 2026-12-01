@@ -4,6 +4,7 @@
 
 | 日期 | 标题 | 来源 | 标签 | 摘要 |
 |------|------|------|------|------|
+| 2026-12-01 | [ChatGPT 发布四周年：从对话到执行的技术回顾](2026-12-01-chatgpt-four-years.md) | 微信公众号/极客公园 | `AI` `Agent` `方法论` | 四周年时间线；区分人口采用率、模型任务时长和真实托管可靠性。 |
 | 2026-12-01 | [电子书下载宝库](2026-12-01-ebook-treasure-chest.md) | GitHub | `工具` `阅读` | 支持按书名、作者和分类组合搜索的中文电子书索引。 |
 | 2026-11-30 | [超简单 DSH 智能体团队：3 个开关，让 DeepSeek 带着 Codex 和 Claude Code 干活](2026-11-30-dsh-agent-team.md) | X/leaf_sanren | `AI` `Agent` `工具` | DeepSeek 拆活验收，按依赖用子 Agent、任务板或外部编码工具。 |
 | 2026-11-30 | [Critical thinking when agents do the work](2026-11-30-addy-osmani-agent-critical-thinking.md) | X/Addy Osmani | `AI` `Agent` `方法论` | 委托执行，不交出判断；先写假设和验收标准，再检查证据没覆盖什么。 |
